@@ -4,6 +4,14 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Peacecambodia</title>
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="theme-color" content="#b8460a">
+<link rel="icon" href="img/icon-192.png">
+<link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Peacecambodia">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="claude:search" content="A bilingual Khmer and English reading library of Buddhist teachings by three meditation teachers. Readers pick a teacher from arched portraits on a saffron banner, filter by topic, search, and open each teaching in a full-screen reader with Khmer and English side by side, text size control and copy buttons. Like a temple library or a scripture reader app.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Moul&family=Noto+Sans+Khmer:wght@400;600&family=Literata:opsz,wght@7..72,400;7..72,600&family=Noto+Sans:wght@400;600&display=swap" rel="stylesheet">
@@ -254,5 +262,6 @@ $('refs').innerHTML=D.refs.map(r=>`<li><a href="${esc(r.url)}" target="_blank" r
 render();verse();fromHash();
 }
 </script>
+<script>if('serviceWorker' in navigator&&location.protocol.startsWith('http'))navigator.serviceWorker.register('sw.js').catch(()=>{})</script>
 </body>
 </html>
