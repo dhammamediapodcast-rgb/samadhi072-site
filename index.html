@@ -37,7 +37,6 @@ button{font:inherit;color:inherit;cursor:pointer}
 
 /* banner */
 .hero{position:relative;overflow:hidden;color:#fff;background:radial-gradient(70% 110% at 88% 0%,#f39a2e 0%,#d8620b 45%,transparent 75%),linear-gradient(100deg,#8e3107 0%,#a93f08 45%,#c4520a 100%);padding:clamp(28px,4vw,56px) max(5vw,16px) 0}
-.wheel{position:absolute;right:-140px;top:-180px;width:560px;height:560px;opacity:.5;filter:drop-shadow(0 0 40px rgba(255,214,110,.55));animation:spin 120s linear infinite;pointer-events:none}
 @keyframes spin{to{transform:rotate(360deg)}}
 .hin{position:relative;max-width:1240px;margin:0 auto;display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:0 clamp(20px,4vw,56px);align-items:end;grid-template-areas:'t p' 'v p'}
 .hin>div:first-child{grid-area:t}.ports{grid-area:p}.verse{grid-area:v}
@@ -55,7 +54,7 @@ h1 .serif{font-weight:600}
 .fade{animation:fade .6s ease}
 @keyframes fade{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
 
-.ports{display:grid;grid-template-columns:minmax(0,1fr);gap:12px;align-self:end;padding:350px 0 clamp(24px,4vw,48px)}
+.ports{display:grid;grid-template-columns:minmax(0,1fr);gap:12px;align-self:end;padding:0 0 clamp(24px,4vw,48px)}
 .port{display:grid;grid-template-columns:80px minmax(0,1fr);grid-template-rows:1fr auto;column-gap:16px;align-items:center;text-align:left;color:#fff;border:1px solid rgba(255,255,255,.18);background:rgba(42,24,56,.22);border-radius:20px;padding:10px 14px 10px 10px;transition:background .3s,border-color .3s}
 .port .arch{grid-row:1/3}.port:hover{background:rgba(42,24,56,.38)}
 .port[aria-pressed=true]{background:rgba(42,24,56,.5);border-color:var(--gold)}
@@ -126,14 +125,13 @@ footer{text-align:center;color:var(--mute);font-size:13px;padding:24px 16px 40px
 .toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);background:var(--plum);color:#fff;padding:10px 18px;border-radius:999px;font-size:14px;z-index:30;opacity:0;transition:opacity .3s;pointer-events:none}
 .toast.on{opacity:1}
 
-@media(max-width:860px){.hin{grid-template-columns:minmax(0,1fr);grid-template-areas:'t' 'p' 'v'}.verse{margin:0 0 22px}.ports{padding:40px 0 22px}.wheel{width:380px;height:380px;right:-120px;top:-120px;opacity:.3}}
+@media(max-width:860px){.hin{grid-template-columns:minmax(0,1fr);grid-template-areas:'t' 'p' 'v'}.verse{margin:0 0 22px}.ports{padding:0 0 22px}}
 @media(max-width:600px){.cols{grid-template-columns:minmax(0,1fr)}.port{grid-template-columns:72px minmax(0,1fr)}.port .n{font-size:13px}.port .n .moul{font-size:14px}.rhead img{width:54px;height:68px}.bar{position:static}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.card{opacity:1;transform:none}}
 </style>
 </head>
 <body>
 <header class="hero">
-  <img class="wheel" src="img/wheel.webp" alt="" aria-hidden="true">
   <div class="hin">
     <div>
       <h1><span class="moul">ព្រះធម៌</span><span class="serif">Dhamma Teachings</span></h1>

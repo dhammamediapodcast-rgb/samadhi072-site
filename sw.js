@@ -1,6 +1,6 @@
 // Offline reading: fetch fresh when online, fall back to the saved copy when not.
-const C='dhamma-v1';
-const FILES=['./','index.html','manifest.webmanifest','img/luangpu.jpg','img/luangpor.jpg','img/khunyai.jpg','img/wheel.webp','img/icon-192.png'];
+const C='dhamma-v2';
+const FILES=['./','index.html','manifest.webmanifest','img/luangpu.jpg','img/luangpor.jpg','img/khunyai.jpg','img/icon-192.png'];
 self.addEventListener('install',e=>{e.waitUntil(caches.open(C).then(c=>c.addAll(FILES)));self.skipWaiting()});
 self.addEventListener('activate',e=>{e.waitUntil(caches.keys().then(ks=>Promise.all(ks.filter(k=>k!==C).map(k=>caches.delete(k)))));self.clients.claim()});
 self.addEventListener('fetch',e=>{
